@@ -1,0 +1,13 @@
+CAC BUOC TINH GIA TRI HAU TO 
+
+LAN     TOKEN              NGAN XEP                             THAO TAC
+--------------------------------------------------------------------------------
+1       5                  5                                   Day5vao stack
+2       1                  5 1                                 Day1vao stack
+3       2                  5 1 2                               Day2vao stack
+4       +                  5 3                                 1 + 2 = 3
+5       4                  5 3 4                               Day4vao stack
+6       *                  5 12                                3 * 4 = 12
+7       +                  17                                  5 + 12 = 17
+8       3                  17 3                                Day3vao stack
+ERROR: invalid expression
